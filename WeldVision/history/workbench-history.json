@@ -1,0 +1,34 @@
+[
+  {
+    "Id": "e776b0e1-cfa8-4922-ae70-841f2dd13d83",
+    "CreatedAt": "2026-06-22T18:09:45.5046055+08:00",
+    "WorkingDirectory": "D:\\work\\git_client\\WeldVision\\WeldVision\\\u710A\u63A5\u6D4B\u8BD5",
+    "Status": "Completed",
+    "DetectionSummary": "Detected 8 seams, planned 8 path segments.",
+    "ExportPath": "D:\\work\\git_client\\WeldVision\\WeldVision\\exports\\workbench-20260622-180945-e776b0e1cfa84922ae70841f2dd13d83.json"
+  },
+  {
+    "Id": "dd07198b-580e-4b4b-b497-8fad24b32584",
+    "CreatedAt": "2026-06-22T18:02:48.0394027+08:00",
+    "WorkingDirectory": "D:\\work\\git_client\\WeldVision\\WeldVision\\\u710A\u63A5\u6D4B\u8BD5",
+    "Status": "Completed",
+    "DetectionSummary": "Detected 8 seams, planned 8 path segments.",
+    "ExportPath": "D:\\work\\git_client\\WeldVision\\WeldVision\\exports\\workbench-20260622-180248-dd07198b580e4b4bb4978fad24b32584.json"
+  },
+  {
+    "Id": "b053a054-e3cb-451f-953a-88358e3a5a28",
+    "CreatedAt": "2026-06-22T17:59:23.7686312+08:00",
+    "WorkingDirectory": "D:\\work\\git_client\\WeldVision\\WeldVision\\\u710A\u63A5\u6D4B\u8BD5",
+    "Status": "Completed",
+    "DetectionSummary": "Detected 8 seams, planned 8 path segments.",
+    "ExportPath": "D:\\work\\git_client\\WeldVision\\WeldVision\\exports\\workbench-20260622-175923-b053a054e3cb451f953a88358e3a5a28.json"
+  },
+  {
+    "Id": "a136d225-a23b-4972-86e2-052bb35be69c",
+    "CreatedAt": "2026-06-22T17:37:32.2459273+08:00",
+    "WorkingDirectory": "D:\\work\\git_client\\WeldVision\\WeldVision\\\u710A\u63A5\u6D4B\u8BD5",
+    "Status": "Completed",
+    "DetectionSummary": "Detected 8 seams, planned 8 path segments.",
+    "ExportPath": "D:\\work\\git_client\\WeldVision\\WeldVision\\exports\\workbench-20260622-173732-a136d225a23b497286e2052bb35be69c.json"
+  }
+]

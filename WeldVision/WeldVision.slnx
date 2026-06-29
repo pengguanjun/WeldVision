@@ -1,0 +1,8 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/WeldVision.App/WeldVision.App.csproj" />
+    <Project Path="src/WeldVision.Application/WeldVision.Application.csproj" />
+    <Project Path="src/WeldVision.Domain/WeldVision.Domain.csproj" />
+    <Project Path="src/WeldVision.Infrastructure/WeldVision.Infrastructure.csproj" />
+  </Folder>
+</Solution>
